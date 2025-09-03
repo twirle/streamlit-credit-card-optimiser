@@ -34,7 +34,6 @@ def create_miles_valuation_input():
             min_value=1.0,
             max_value=10.0,
             step=0.1,
-            value=2.0,
             help="Value per mile in cents SGD",
             key="miles_value_cents"
         )

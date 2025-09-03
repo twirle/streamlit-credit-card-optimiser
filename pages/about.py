@@ -4,7 +4,7 @@ from components.category_help import CATEGORY_HELP
 import pandas as pd
 
 st.subheader("📈About Credit Card Optimiser")
-st.caption("**🏷️Card info database last updated**: 21 Jul 2025")
+st.caption("**🏷️Card info database last updated**: 24 Sep 2025")
 
 """
 This tool helps you find the best credit card strategy to maximise your rewards based on your spending patterns. It calculates optimal rewards based on your monthly spending habits on-the-fly, and displays the result of each single card or multi-card strategy.
@@ -34,7 +34,6 @@ with st.expander("Spending Categories Explained", expanded=False):
     I have previously split 'Transport' into SimplyGo and ride-hailing already.
     """
 
-
 with st.expander("Next Steps", expanded=False):
     """
 
@@ -43,5 +42,6 @@ with st.expander("Next Steps", expanded=False):
     3. Add more cards to database.
 
     """
+
 
 "Many thanks to [Milelion](https://milelion.com/)."
